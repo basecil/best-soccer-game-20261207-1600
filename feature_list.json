@@ -1,0 +1,45 @@
+{
+ "features": [
+  {
+   "id": "pitch",
+   "passes": true,
+   "what": "Marked pitch, two goals with nets, centre circle, boxes, corner arcs, striped grass, floodlit stadium crowd"
+  },
+  {
+   "id": "teams",
+   "passes": true,
+   "what": "Two readable 5-player teams plus goalkeepers in distinct kits with numbers and shadows"
+  },
+  {
+   "id": "controls",
+   "passes": true,
+   "what": "Keyboard move/sprint/pass/through-ball/charged shot/tackle/switch and mouse aim + click pass"
+  },
+  {
+   "id": "ball",
+   "passes": true,
+   "what": "Ball physics: dribble, travelling passes, rising charged shots, bounce, posts, goal detection"
+  },
+  {
+   "id": "ai",
+   "passes": true,
+   "what": "Teammate runs, opponent pressing/marking, AI passing/shooting, goalkeeper positioning and diving saves"
+  },
+  {
+   "id": "match",
+   "passes": true,
+   "what": "Scoreboard, 90-minute clock, kickoff resets, goal celebration, half/full-time, result and restart"
+  },
+  {
+   "id": "depth",
+   "passes": true,
+   "what": "Stamina sprint, shot charge meter, 3 difficulties, pause, mute, synthesized whistle/kick/crowd sounds"
+  },
+  {
+   "id": "shots",
+   "passes": true,
+   "what": "Four real-render screenshots: live attack cover, build-up play, goal celebration, full-time result"
+  }
+ ],
+ "game": "Tidewater Derby"
+}
